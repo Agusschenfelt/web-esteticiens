@@ -5,6 +5,8 @@ import About from './components/About';
 import Gallery from './components/Gallery';
 import Reviews from './components/Reviews';
 import Contact from './components/Contact';
+import Navbar from './components/Navbar';
+import WhatsAppFloat from './components/WhatsAppFloat';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 
@@ -46,14 +48,35 @@ function App() {
   }, []);
 
   return (
-    <div ref={mainRef} className="antialiased overflow-x-hidden bg-brand-light">
+    <div ref={mainRef} className="antialiased overflow-x-hidden bg-brand-light font-sans">
       <Preloader />
-      <Hero />
-      <Services />
-      <About />
-      <Gallery />
-      <Reviews />
-      <Contact />
+      <Navbar />
+      
+      <div id="hero">
+        <Hero />
+      </div>
+      
+      <div id="services">
+        <Services />
+      </div>
+      
+      <div id="about">
+        <About />
+      </div>
+      
+      <div id="gallery">
+        <Gallery />
+      </div>
+      
+      <div id="reviews">
+        <Reviews />
+      </div>
+      
+      <div id="contact">
+        <Contact />
+      </div>
+
+      <WhatsAppFloat />
     </div>
   );
 }
